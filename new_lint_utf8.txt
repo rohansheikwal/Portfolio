@@ -1,0 +1,42 @@
+﻿
+> portfolio@0.0.0 lint
+> eslint .
+
+
+C:\Users\ASUS\Documents\Portfolio\Portfolio\Portfolio\src\components\ParticleNebula.jsx
+  40:9  warning  Compilation Skipped: Inline `class` declarations are not supported
+
+Move class declarations outside of components/hooks.
+
+   38 |
+   39 |         // Core Mathematical 3D Particle Node
+>  40 |         class Particle {
+      |         ^^^^^^^^^^^^^^^^
+>  41 |             constructor() {
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  42 |                 // Initialize positions deep inside the spherical volume
+      ΓÇª
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 130 |             }
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 131 |         }
+      | ^^^^^^^^^^ Inline `class` declarations are not supported
+  132 |
+  133 |         const particles = Array.from({ length: PARTICLE_COUNT }, () => new Particle());
+  134 |
+
+  react-hooks/unsupported-syntax
+
+C:\Users\ASUS\Documents\Portfolio\Portfolio\Portfolio\src\components\SkillGlobe.jsx
+  202:34  warning  The ref value 'mountRef.current' will likely have changed by the time this effect cleanup function runs. If this ref points to a node rendered by React, copy 'mountRef.current' to a variable inside the effect, and use that variable in the cleanup function  react-hooks/exhaustive-deps
+
+C:\Users\ASUS\Documents\Portfolio\Portfolio\Portfolio\src\components\sections\Contact.jsx
+  38:18  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ASUS\Documents\Portfolio\Portfolio\Portfolio\src\components\sections\Skills.jsx
+  21:7   error  'categories' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]|motion/u      no-unused-vars
+  24:23  error  'setActiveTab' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]|motion/u    no-unused-vars
+  26:11  error  'filteredSkills' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]|motion/u  no-unused-vars
+
+Γ£û 6 problems (4 errors, 2 warnings)
+
